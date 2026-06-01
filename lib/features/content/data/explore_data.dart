@@ -1,0 +1,118 @@
+import '../models/content_model.dart';
+
+class ExploreData {
+  static List<ContentModel> getContent() {
+    return [
+      ContentModel(
+        id: '1',
+        title: 'Getting Started with Flutter',
+        description:
+            'Learn the basics of Flutter development and build your first app',
+        authorId: 'author1',
+        authorName: 'Sarah Johnson',
+        createdAt: DateTime.now().subtract(const Duration(days: 2)),
+        tags: ['Flutter', 'Mobile', 'Tutorial'],
+      ),
+      ContentModel(
+        id: '2',
+        title: 'Advanced State Management',
+        description: 'Deep dive into Provider, Riverpod, and BLoC patterns',
+        authorId: 'author2',
+        authorName: 'Mike Chen',
+        createdAt: DateTime.now().subtract(const Duration(days: 5)),
+        tags: ['Flutter', 'State Management'],
+      ),
+      ContentModel(
+        id: '3',
+        title: 'Building Responsive UIs',
+        description: 'Create beautiful responsive layouts for all screen sizes',
+        authorId: 'author3',
+        authorName: 'Emma Davis',
+        createdAt: DateTime.now().subtract(const Duration(days: 7)),
+        tags: ['UI', 'Design', 'Responsive'],
+      ),
+      ContentModel(
+        id: '4',
+        title: 'Material Design 3 Guide',
+        description:
+            'Implement Material You design system in your Flutter apps',
+        authorId: 'author1',
+        authorName: 'Sarah Johnson',
+        createdAt: DateTime.now().subtract(const Duration(days: 10)),
+        tags: ['Material 3', 'Design'],
+      ),
+      ContentModel(
+        id: '5',
+        title: 'Flutter Web Development',
+        description: 'Build progressive web apps with Flutter',
+        authorId: 'author4',
+        authorName: 'Alex Kumar',
+        createdAt: DateTime.now().subtract(const Duration(days: 12)),
+        tags: ['Web', 'Flutter'],
+      ),
+      ContentModel(
+        id: '6',
+        title: 'Animation Techniques',
+        description: 'Master implicit and explicit animations in Flutter',
+        authorId: 'author2',
+        authorName: 'Mike Chen',
+        createdAt: DateTime.now().subtract(const Duration(days: 15)),
+        tags: ['Animation', 'UI'],
+      ),
+      ContentModel(
+        id: '7',
+        title: 'Testing Best Practices',
+        description: 'Write comprehensive tests for your Flutter applications',
+        authorId: 'author3',
+        authorName: 'Emma Davis',
+        createdAt: DateTime.now().subtract(const Duration(days: 18)),
+        tags: ['Testing', 'Quality'],
+      ),
+      ContentModel(
+        id: '8',
+        title: 'Performance Optimization',
+        description: 'Optimize your Flutter app for better performance',
+        authorId: 'author4',
+        authorName: 'Alex Kumar',
+        createdAt: DateTime.now().subtract(const Duration(days: 20)),
+        tags: ['Performance', 'Optimization'],
+      ),
+      ContentModel(
+        id: '9',
+        title: 'Custom Widgets Guide',
+        description: 'Create reusable custom widgets for your design system',
+        authorId: 'author1',
+        authorName: 'Sarah Johnson',
+        createdAt: DateTime.now().subtract(const Duration(days: 22)),
+        tags: ['Widgets', 'Components'],
+      ),
+      ContentModel(
+        id: '10',
+        title: 'Navigation Patterns',
+        description: 'Implement complex navigation flows with GoRouter',
+        authorId: 'author2',
+        authorName: 'Mike Chen',
+        createdAt: DateTime.now().subtract(const Duration(days: 25)),
+        tags: ['Navigation', 'Routing'],
+      ),
+      ContentModel(
+        id: '11',
+        title: 'Accessibility in Flutter',
+        description: 'Make your apps accessible to everyone',
+        authorId: 'author3',
+        authorName: 'Emma Davis',
+        createdAt: DateTime.now().subtract(const Duration(days: 28)),
+        tags: ['Accessibility', 'Inclusive'],
+      ),
+      ContentModel(
+        id: '12',
+        title: 'Dark Mode Implementation',
+        description: 'Add beautiful dark mode support to your Flutter app',
+        authorId: 'author4',
+        authorName: 'Alex Kumar',
+        createdAt: DateTime.now().subtract(const Duration(days: 30)),
+        tags: ['Theme', 'Dark Mode'],
+      ),
+    ];
+  }
+}
